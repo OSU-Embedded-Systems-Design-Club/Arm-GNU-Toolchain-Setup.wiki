@@ -1,0 +1,1 @@
+First, re-flash your STLink with the SEGGER J-Link firmware (if using ST's Nucleo Boards) using this [link](https://www.segger.com/downloads/jlink#MCU-Link)
